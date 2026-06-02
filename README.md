@@ -43,6 +43,8 @@ numpy
 pandas
 scikit-learn
 matplotlib
+seaborn
+modAL-python
 scipy
 shap
 openpyxl

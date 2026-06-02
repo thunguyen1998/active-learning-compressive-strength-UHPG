@@ -1,0 +1,10 @@
+data/*.xlsx
+data/*.csv
+outputs/
+__pycache__/
+*.pyc
+.env
+.DS_Store
+
+# Allow secondary data
+!data/2nd_data.xlsx
